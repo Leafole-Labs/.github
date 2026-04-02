@@ -1,2 +1,2 @@
-# Kiti Co.
-Kiti Company é um grupo responsável pela Laçar, Clow Games, Tópicos, Kitinomy, Clow Browser entre outros produtos. A maioria de seus projetos são liberados no GitHub de forma completa ou semi-completa.
+# Leafole
+Leafole Labs é um Laboratório Tech responsável por: LeafoleCLI (ClowCLI), LeafoleOS (LaçarOS), Tópicos entre outros projetos. A maioria de seus projetos são liberados no GitHub de forma completa ou semi-completa.
