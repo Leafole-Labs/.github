@@ -6,8 +6,8 @@ Founded from years of continuous experimentation, Leafole Labs explores ideas ac
 
 ## Projects
 
-* **Tópicos** — a social platform built around comment-based discussions.
-* **LeafoleCLI** — an alternative command-line experience for Windows.
+* **Tópicos** / **Sociverso** — a social platform built around comment-based discussions.
+* **LeafoleOS** — A linux-based Operating System.
 * Experimental applications, tools, and research projects.
 
 ## Philosophy
@@ -21,11 +21,6 @@ Leafole Labs operates as a technology laboratory rather than a traditional softw
 * **2023** — Launch of Tópicos.
 * **2025** — Acquisition of kiti.dev and brand structuring efforts.
 * **2026** — Establishment of Leafole Labs.
-
-## Design
-
-* Primary typeface: Museo Moderno
-* Brand palette inspired by nature, creativity, and experimentation
 
 ## Links
 
